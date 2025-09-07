@@ -5,4 +5,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_radxa02_tab.mk
+    $(LOCAL_DIR)/lmodroid_radxa02_tab.mk
